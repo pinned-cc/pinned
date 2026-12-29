@@ -3,7 +3,7 @@
 # (golang:1.27.3-alpine, multi platform index, looked up 2026-10-30); bump
 # tag and digest together, and keep the go line in go.mod on the same Go.
 # Dependabot proposes the bumps.
-FROM --platform=$BUILDPLATFORM golang:1.27.3-alpine@sha256:d200d2dd76b03a99b52651fd1325aff7dcd35422c35c01bac56571b0507f3deb AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 RUN apk add --no-cache ca-certificates tzdata zip
 WORKDIR /src
 COPY go.mod go.sum ./
